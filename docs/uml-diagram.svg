@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650">
+  <rect width="1000" height="650" fill="#ffffff"/>
+  <style>
+    .box{fill:#f8fafc;stroke:#334155;stroke-width:2;rx:10}
+    .head{font: bold 20px Arial;fill:#0f172a}
+    .body{font: 15px Arial;fill:#334155}
+    .line{stroke:#475569;stroke-width:2;fill:none}
+    .note{font: 14px Arial;fill:#475569}
+  </style>
+  <text x="500" y="42" text-anchor="middle" class="head" font-size="26">Vehicle Management System — UML Class Diagram</text>
+  <rect class="box" x="360" y="75" width="280" height="170"/>
+  <text x="500" y="105" text-anchor="middle" class="head">&lt;&lt;abstract&gt;&gt; Vehicle</text>
+  <line x1="360" y1="118" x2="640" y2="118" class="line"/>
+  <text x="380" y="145" class="body">- brand: String</text>
+  <text x="380" y="168" class="body"># year: int</text>
+  <text x="380" y="191" class="body">- driver: Driver</text>
+  <line x1="360" y1="202" x2="640" y2="202" class="line"/>
+  <text x="380" y="225" class="body">+ startEngine(): void {abstract}</text>
+  <text x="380" y="244" class="body">+ stopEngine(): void {abstract}</text>
+  <path d="M500 285 L500 260 L170 260 L170 300 M500 260 L500 300 M500 260 L830 260 L830 300" class="line"/>
+  <path d="M500 245 L500 260" class="line"/>
+  <path d="M500 260 L500 245" class="line"/>
+  <path d="M170 300 l-10 -16 h20 z M500 300 l-10 -16 h20 z M830 300 l-10 -16 h20 z" fill="#475569"/>
+  <rect class="box" x="60" y="315" width="220" height="145"/>
+  <text x="170" y="345" text-anchor="middle" class="head">Car</text>
+  <line x1="60" y1="358" x2="280" y2="358" class="line"/>
+  <text x="80" y="385" class="body">- doors: int</text>
+  <text x="80" y="408" class="body">- fuelType: String</text>
+  <line x1="60" y1="420" x2="280" y2="420" class="line"/>
+  <text x="80" y="445" class="body">+ startEngine(), stopEngine()</text>
+  <rect class="box" x="390" y="315" width="220" height="145"/>
+  <text x="500" y="345" text-anchor="middle" class="head">Motorcycle</text>
+  <line x1="390" y1="358" x2="610" y2="358" class="line"/>
+  <text x="410" y="390" class="body">- hasSidecar: boolean</text>
+  <line x1="390" y1="420" x2="610" y2="420" class="line"/>
+  <text x="410" y="445" class="body">+ startEngine(), stopEngine()</text>
+  <rect class="box" x="720" y="315" width="220" height="145"/>
+  <text x="830" y="345" text-anchor="middle" class="head">Truck</text>
+  <line x1="720" y1="358" x2="940" y2="358" class="line"/>
+  <text x="740" y="385" class="body">- capacity: double</text>
+  <text x="740" y="408" class="body">- numAxles: int</text>
+  <line x1="720" y1="420" x2="940" y2="420" class="line"/>
+  <text x="740" y="445" class="body">+ startEngine(), stopEngine()</text>
+  <rect class="box" x="390" y="515" width="220" height="105"/>
+  <text x="500" y="545" text-anchor="middle" class="head">Driver</text>
+  <line x1="390" y1="558" x2="610" y2="558" class="line"/>
+  <text x="410" y="582" class="body">- name: String</text>
+  <text x="410" y="604" class="body">- licenseNumber: String</text>
+  <path d="M640 160 L900 160 L900 490 L610 490 L610 515" class="line"/>
+  <text x="785" y="480" class="note">driver association</text>
+  <text x="500" y="640" text-anchor="middle" class="note">Inheritance: Car, Motorcycle, and Truck extend Vehicle. Vehicle stores a Driver reference.</text>
+</svg>
