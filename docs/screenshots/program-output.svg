@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="800" viewBox="0 0 920 800">
+<rect width="920" height="100%" rx="12" fill="#111827"/>
+<rect x="0" y="0" width="920" height="38" rx="12" fill="#1f2937"/>
+<circle cx="22" cy="19" r="6" fill="#ef4444"/><circle cx="44" cy="19" r="6" fill="#f59e0b"/><circle cx="66" cy="19" r="6" fill="#22c55e"/>
+<text x="460" y="25" text-anchor="middle" font-family="Arial" font-size="14" fill="#e5e7eb">Vehicle Management System — Console Output</text>
+<text x="24" y="65" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">================================</text>
+<text x="24" y="87" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Car engine started with a key or start button.</text>
+<text x="24" y="109" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Brand: Toyota</text>
+<text x="24" y="131" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Year: 2022</text>
+<text x="24" y="153" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Type: Car</text>
+<text x="24" y="175" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Doors: 4</text>
+<text x="24" y="197" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Fuel type: Petrol</text>
+<text x="24" y="219" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Car engine stopped.</text>
+<text x="24" y="241" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">--- Driver Information ---</text>
+<text x="24" y="263" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Driver name: Alex Morgan</text>
+<text x="24" y="285" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">License number: DL-10025</text>
+<text x="24" y="307" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">================================</text>
+<text x="24" y="329" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Motorcycle engine started.</text>
+<text x="24" y="351" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Brand: Honda</text>
+<text x="24" y="373" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Year: 2021</text>
+<text x="24" y="395" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Type: Motorcycle</text>
+<text x="24" y="417" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Has sidecar: No</text>
+<text x="24" y="439" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Motorcycle engine stopped.</text>
+<text x="24" y="461" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">--- Driver Information ---</text>
+<text x="24" y="483" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Driver name: Taylor Reed</text>
+<text x="24" y="505" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">License number: DL-20418</text>
+<text x="24" y="527" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">================================</text>
+<text x="24" y="549" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Truck diesel engine started.</text>
+<text x="24" y="571" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Brand: Volvo</text>
+<text x="24" y="593" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Year: 2020</text>
+<text x="24" y="615" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Type: Truck</text>
+<text x="24" y="637" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Capacity: 18.5 tons</text>
+<text x="24" y="659" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Number of axles: 3</text>
+<text x="24" y="681" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Truck engine stopped.</text>
+<text x="24" y="703" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">--- Driver Information ---</text>
+<text x="24" y="725" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Driver name: Alex Morgan</text>
+<text x="24" y="747" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">License number: DL-10025</text>
+<text x="24" y="769" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">================================</text>
+<text x="24" y="791" font-family="Consolas, monospace" font-size="15" fill="#d1fae5">Vehicle management process completed.</text>
+</svg>
