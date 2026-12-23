@@ -1,0 +1,34 @@
+================================
+Car engine started with a key or start button.
+Brand: Toyota
+Year: 2022
+Type: Car
+Doors: 4
+Fuel type: Petrol
+Car engine stopped.
+--- Driver Information ---
+Driver name: Alex Morgan
+License number: DL-10025
+================================
+Motorcycle engine started.
+Brand: Honda
+Year: 2021
+Type: Motorcycle
+Has sidecar: No
+Motorcycle engine stopped.
+--- Driver Information ---
+Driver name: Taylor Reed
+License number: DL-20418
+================================
+Truck diesel engine started.
+Brand: Volvo
+Year: 2020
+Type: Truck
+Capacity: 18.5 tons
+Number of axles: 3
+Truck engine stopped.
+--- Driver Information ---
+Driver name: Alex Morgan
+License number: DL-10025
+================================
+Vehicle management process completed.
