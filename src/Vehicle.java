@@ -27,6 +27,14 @@ public abstract class Vehicle {
         this.driver = driver;
     }
 
+    /*
+     * Default (package-private) access modifier:
+     * this method can be accessed by classes in the same package.
+     */
+    String getVehicleCategory() {
+        return "General vehicle";
+    }
+
     public abstract void startEngine();
 
     public abstract void stopEngine();
@@ -34,5 +42,6 @@ public abstract class Vehicle {
     public void displayInfo() {
         System.out.println("Brand: " + brand);
         System.out.println("Year: " + year);
+        System.out.println("Category: " + getVehicleCategory());
     }
 }
